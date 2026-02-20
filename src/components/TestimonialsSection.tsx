@@ -144,7 +144,7 @@ export default function TestimonialsSection() {
                 .getElementById("contact")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="bg-primary text-primary-foreground px-10 py-5 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_hsl(var(--primary)/0.5)]"
+            className="bg-primary text-primary-foreground px-10 p-2  md:py-5 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_hsl(var(--primary)/0.5)]"
           >
             Quero automatizar minha operação
           </button>
